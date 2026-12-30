@@ -330,5 +330,4 @@ The output file is created by the writing task. Confirm that:
 - Web extraction uses `requests` and `BeautifulSoup`.
 - PDF extraction uses `pypdf`.
 - The project currently has no command-line arguments; edit `main.py` to change the topic and sources.
-#   G e n e r a t e - T e x t - B l o g - b y - u s i n g - C r e w A I - M u l t i a g e n t -  
- 
+#
